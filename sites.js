@@ -86,70 +86,70 @@ window.SITES = [
     name: "سامح حسن بيوتي سالون",
     line: "سالون نسائي في المنصورة: شعر وبشرة وباديكير، وحجز على واتساب.",
     url: "https://hakimhager35-svg.github.io/concept-sites/samah.html",
-    img: "samah.webp",
+    img: "samah-2.webp",
     tag: "نموذج تصميم"
   },
   {
     name: "Rosale Flowers",
     line: "ورد المنصورة: بوكيهات وتوصيل ٢٤ ساعة، وتنسيق البوكيه قبل الطلب.",
     url: "https://hakimhager35-svg.github.io/concept-sites/rosale.html",
-    img: "rosale.webp",
+    img: "rosale-2.webp",
     tag: "نموذج تصميم"
   },
   {
     name: "بصريات ايما",
     line: "بصريات في المنصورة: نظارات وعدسات، وتجربة اختيار النظارة قبل الطلب.",
     url: "https://hakimhager35-svg.github.io/concept-sites/eyama.html",
-    img: "eyama.webp",
+    img: "eyama-2.webp",
     tag: "نموذج تصميم"
   },
   {
     name: "بدير للستائر والأنتيكات",
     line: "ستائر وتفصيل وتركيب في المنصورة، وتجربة تختار فيها لون الستارة وتشوفها على الشباك.",
     url: "https://hakimhager35-svg.github.io/concept-sites/badeer.html",
-    img: "badeer.webp",
+    img: "badeer-2.webp",
     tag: "نموذج تصميم"
   },
   {
     name: "باركاديلو للحيوانات الأليفة",
     line: "مستلزمات قطط وكلاب وطيور وأسماك في المنصورة، وتجهيز شنطة العناية لحيوانك قبل الطلب.",
     url: "https://hakimhager35-svg.github.io/concept-sites/barkadelo.html",
-    img: "barkadelo.webp",
+    img: "barkadelo-2.webp",
     tag: "نموذج تصميم"
   },
   {
     name: "ديزني لاند — حضانة أطفال",
     line: "حضانة أطفال في مدينة مبارك بالمنصورة: فصول وألعاب ومساحات لعب، وحجز زيارة لطفلك.",
     url: "https://hakimhager35-svg.github.io/concept-sites/disney.html",
-    img: "disney.webp",
+    img: "disney-2.webp",
     tag: "نموذج تصميم"
   },
   {
     name: "كارما كار كير ٧٧",
     line: "غسيل وتنظيف سيارات في المنصورة: تختار الباكدج وتشوف العربية بتتغسل، وتحجز على واتساب.",
     url: "https://hakimhager35-svg.github.io/concept-sites/karma.html",
-    img: "karma.webp",
+    img: "karma-2.webp",
     tag: "نموذج تصميم"
   },
   {
     name: "My Bike Shop",
     line: "دراجات وقطع غيار وصيانة في المنصورة: تختار مقاسك ولون عجلتك قبل ما تكلمهم.",
     url: "https://hakimhager35-svg.github.io/concept-sites/mybike.html",
-    img: "mybike.webp",
+    img: "mybike-2.webp",
     tag: "نموذج تصميم"
   },
   {
     name: "دراي كلين سوبر ستار ٢",
     line: "غسيل وكوي وتنظيف جاف في المنصورة، والصفحة بتجهّز رسالة الطلب بالميعاد والسعر.",
     url: "https://hakimhager35-svg.github.io/concept-sites/superstar.html",
-    img: "superstar.webp",
+    img: "superstar-2.webp",
     tag: "نموذج تصميم"
   },
   {
     name: "M&S Gift Gallery — هدايا وشنط",
     line: "هدايا ودباديب وشنط واكسسوارات في المنصورة: تختار المناسبة ولون العلبة والعلبة بتتفتح على الشاشة، وبعدين تبعت الطلب على واتساب.",
     url: "https://hakimhager35-svg.github.io/concept-sites/msgift.html",
-    img: "msgift.webp",
+    img: "msgift-2.webp",
     tag: "نموذج تصميم"
   }
 ];
