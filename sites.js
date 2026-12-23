@@ -48,6 +48,12 @@ window.SITES = [
     tag: "نموذج تصميم"
   },
   {
+    name: "مصنّف الأشياء الذكية",
+    line: "كاميرا المتصفح بتفرّق بين كوب وموبايل وكتاب، وبتقول نسبة الثقة — موديل شغّال جوه الصفحة.",
+    url: "https://hakimhager35-svg.github.io/smart-object-classifier/",
+    img: "smartobj.webp"
+  },
+  {
     name: "معرض النجار للأثاث والمطابخ",
     line: "مطابخ بالمقاس وغرف نوم في دمياط الجديدة، بأسعار معلنة وطلب عرض سعر.",
     url: "https://hakimhager35-svg.github.io/concept-sites/najjar.html",
