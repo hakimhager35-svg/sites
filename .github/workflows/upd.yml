@@ -1,0 +1,22 @@
+name: publish sites
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: swap files
+        run: |
+          cp sites-24.js sites.js
+          rm -f sites-24.js .github/workflows/upd.yml
+      - name: commit
+        run: |
+          git config user.name "hakimhager35-svg"
+          git config user.email "hakimhager35@gmail.com"
+          git add -A
+          git commit -m "add smart factory safety to the gallery" || true
+          git push
